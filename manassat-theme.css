@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap");
+/* Manassat website look: IBM Plex Sans Arabic, cream / near-black / turquoise */
+html,body,button,input,select,textarea,.video-caption{font-family:"IBM Plex Sans Arabic","Plex Arabic",system-ui,Tahoma,sans-serif!important}
+body{background:#f3f0e9!important;color:#151716!important}
+.page{background:#f9f9f4!important;box-shadow:0 0 30px rgba(21,23,22,.08)!important}
+.topbar,.foot{background:#151716!important}
+.topbar .crumb,.hero .kick{color:#18b8b0!important}
+.foot{color:#a9b0ab!important}
+h1,h2,.stat b,.d-stat .v{color:#151716!important}
+.hero p,.p{color:#3b423e!important}
+.hero .sub,.card .cat,.d-body .cat,.stat span,.d-stat .l,.d-stat .v small,.facts td:first-child,.fmeta,.fempty,.d-video span{color:#667168!important}
+.stat,.d-stat{background:#f3f0e9!important;border-radius:8px!important;border:1px solid #e8e6df}
+.card{border:1px solid #e8e6df!important;border-radius:10px!important;box-shadow:0 8px 20px rgba(21,23,22,.07)!important;background:#fff!important}
+.card .img,.d-hero,.video-poster,.d-video{background-color:#151716!important}
+.card .img .overlay-logo{background:rgba(21,23,22,.25)!important}
+.badge{border-radius:6px!important}
+.badge.live{background:#18b8b0!important;box-shadow:0 2px 8px rgba(24,184,176,.45)!important}
+.badge.sold{background:#151716!important;border:1px solid #18b8b0!important;color:#18b8b0!important}
+.chip{border:1px solid #18b8b0!important;background:#f3fbfa!important;color:#151716!important;border-radius:6px!important}
+.chip b{color:#147e78!important}
+.btn,.d-btn,.wa{border-radius:8px!important}
+.btn.navy,.d-btn{background:#151716!important;color:#fff!important}
+.btn.gold{background:#18b8b0!important;color:#fff!important}
+.btn.ghost{border:1.5px solid #18b8b0!important;color:#147e78!important;background:#fff!important}
+.d-video .play,.video-play{background:#18b8b0!important}
+.d-video .play::after{border-left-color:#fff!important}
+.video-play:after{border-left-color:#fff!important}
+.vchip{background:#151716!important;border-radius:6px!important}
+.vchip:before{border-left-color:#18b8b0!important}
+.sec{border-right:4px solid #18b8b0!important;color:#151716!important}
+.back{color:#147e78!important}
+.facts td{border-bottom:1px solid #e8e6df!important}
+.fbar{background:#f9f9f4!important;border-bottom:1px solid #e8e6df!important;box-shadow:0 4px 12px rgba(21,23,22,.05)!important}
+.fsearch,.frow select{border:1.5px solid #d9d7d0!important;border-radius:8px!important;background:#fff!important;color:#151716!important}
+.fsearch:focus{border-color:#18b8b0!important}
+.fmeta button{color:#147e78!important}
