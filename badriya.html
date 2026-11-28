@@ -1,0 +1,72 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>دار البدرية - منصات العقارية</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#f6f3ec;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;color:#0f1f3d}
+.page{max-width:520px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 30px rgba(15,31,61,.08)}
+.topbar{background:#0f1f3d;padding:14px 18px;display:flex;align-items:center;justify-content:space-between}
+.topbar img{height:26px}
+.topbar .crumb{color:#c9a24b;font-size:11px;letter-spacing:2px;direction:ltr}
+.hero{padding:26px 18px 8px}
+.hero .kick{color:#c9a24b;font-size:12px;font-weight:700;letter-spacing:1px}
+.hero h1{font-size:30px;margin:4px 0 2px}
+.hero .sub{font-size:16px;color:#5a6477;margin-bottom:8px}
+.hero p{font-size:14px;line-height:1.9;color:#3d4a63}
+.stats{display:flex;gap:8px;padding:14px 18px 4px;flex-wrap:wrap}
+.stat{flex:1;min-width:100px;background:#f3f5fa;border-radius:12px;padding:10px;text-align:center}
+.stat b{display:block;font-size:18px;color:#0f1f3d}
+.stat span{font-size:11px;color:#5a6477}
+.cards{padding:14px 18px 26px;display:flex;flex-direction:column;gap:18px}
+.card{border:1px solid #e8e4da;border-radius:16px;overflow:hidden;box-shadow:0 6px 18px rgba(15,31,61,.07);background:#fff}
+.card .img{position:relative;aspect-ratio:16/9;background:#0f1f3d center/cover no-repeat}
+.card .img.contain{background-color:#0f1f3d;background-size:cover}
+.video-poster{display:block;width:calc(100% - 28px);margin:0 14px 12px;position:relative;aspect-ratio:16/9;border:0;border-radius:12px;background:#0f1f3d center/cover;cursor:pointer;overflow:hidden}
+.video-poster:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,31,61,.7),transparent 55%)}
+.video-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:#c9a24b;box-shadow:0 3px 12px #0006}
+.video-play:after{content:"";position:absolute;left:24px;top:19px;border-top:10px solid transparent;border-bottom:10px solid transparent;border-left:15px solid #0f1f3d}
+.video-caption{position:absolute;bottom:10px;right:12px;color:white;font:700 13px system-ui,Tahoma,sans-serif}
+.video-poster iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.card .img .overlay-logo{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(15,31,61,.25)}
+.card .img .overlay-logo img{width:62%;filter:drop-shadow(0 2px 8px rgba(0,0,0,.4))}
+.badge{position:absolute;top:10px;right:10px;font-size:12px;font-weight:700;border-radius:8px;padding:5px 12px;color:#fff}
+.badge.live{background:#1f9d55;box-shadow:0 2px 8px rgba(31,157,85,.5)}
+.badge.sold{background:#0f1f3d;border:1px solid #c9a24b;color:#c9a24b}
+.card .body{padding:14px 14px 16px}
+.card h2{font-size:19px;margin-bottom:2px}
+.card .cat{font-size:13px;color:#5a6477;margin-bottom:10px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip{font-size:12px;border:1px solid #c9a24b;color:#0f1f3d;border-radius:8px;padding:4px 9px;background:#fffdf7}
+.chip b{color:#b18a35}
+.btns{display:flex;gap:8px}
+.btn{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;border-radius:12px;padding:12px 8px;display:flex;align-items:center;justify-content:center;gap:6px}
+.btn.navy{background:#0f1f3d;color:#fff}
+.btn.gold{background:#c9a24b;color:#0f1f3d}
+.btn.ghost{border:1.5px solid #c9a24b;color:#0f1f3d;background:#fff}
+.note{margin:0 18px 18px;background:#f3f5fa;border-radius:12px;padding:12px;font-size:12px;color:#5a6477;line-height:1.8;text-align:center}
+.wa{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 18px 26px;padding:14px;border-radius:14px;background:#25d366;color:#fff;font-weight:700;text-decoration:none;font-size:15px}
+.foot{background:#0f1f3d;color:#8fa0bd;text-align:center;font-size:11px;padding:16px}
+/* detail page */
+.d-hero{position:relative;aspect-ratio:16/9;background:#0f1f3d center/cover no-repeat}
+.d-hero .badge{top:12px;right:12px;font-size:13px}
+.d-body{padding:20px 18px}
+.d-body h1{font-size:26px;margin-bottom:2px}
+.d-body .cat{font-size:14px;color:#5a6477;margin-bottom:16px}
+.d-stats{display:flex;gap:8px;margin-bottom:16px}
+.d-stat{flex:1;background:#f3f5fa;border-radius:12px;padding:12px 6px;text-align:center}
+.d-stat .l{font-size:11px;color:#5a6477;margin-bottom:4px}
+.d-stat .v{font-size:15px;font-weight:700}
+.d-stat .v small{display:block;font-size:11px;font-weight:400;color:#5a6477}
+.d-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#0f1f3d;color:#fff;text-decoration:none;font-weight:700;font-size:15px;border-radius:12px;padding:15px;margin-bottom:12px}
+.d-video{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#0f1f3d;border-radius:12px;padding:26px;color:#fff;margin-bottom:12px}
+.d-video .play{width:52px;height:52px;border-radius:50%;background:#c9a24b;display:flex;align-items:center;justify-content:center}
+.d-video .play::after{content:"";border-right:0;border-top:9px solid transparent;border-bottom:9px solid transparent;border-left:14px solid #0f1f3d;margin-left:-2px}
+.d-video span{font-size:12px;color:#8fa0bd}
+.back{display:block;text-align:center;color:#b18a35;text-decoration:none;font-size:13px;font-weight:700;padding:6px 0 22px}
+
+.vchip{display:inline-flex;align-items:center;gap:5px;font-size:12px;border:0;background:#0f1f3d;color:#fff;border-radius:8px;padding:4px 10px;text-decoration:none}
+.vchip:before{content:"";border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:8px solid #c9a24b}
+.video-poster{width:100%;margin:0 0 12px}
+.sec{margin:18px 0 6px;font-size:16px;font-weight:700;color:#0f1f3d;border-right:4px solid #c9a24b;padding-right:8px}
+.p{font-size:14px;line-height:1.9;color:#3d4a63}
+.thin{background:#fff8e6;border:1px solid #e8d49a;border-radius:10px;padding:10px;font-size:12px;color:#7a5d12;margin-top:12px;line-height:1.8}
+.facts{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+.facts td{padding:9px 6px;border-bottom:1px solid #eee}.facts td:first-child{color:#5a6477;width:38%}
+</style></head><body><div class="page"><div class="d-hero" style="background-image:url('data:image/webp;base64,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')"><span class="badge sold">تم البيع</span></div><div class="d-body"><h1>دار البدرية</h1><div class="cat">عقارات · الأحساء</div><div class="chips"><span class=chip>2 أكتوبر 2025</span><span class=chip>يوم واحد</span><span class=chip>218 عقاراً</span></div><div class="sec">ملخص المزاد</div><p class="p">مزاد عقاري بإشراف منصات العقارية في الأحساء. التفاصيل الكاملة في الملف التعريفي.</p><table class="facts"><tr><td>تاريخ المزاد</td><td>2 أكتوبر 2025</td></tr><tr><td>المدة</td><td>يوم واحد</td></tr><tr><td>عدد العقارات</td><td>218 عقاراً</td></tr><tr><td>الموقع</td><td>الأحساء</td></tr></table><div class="thin">صفحة مختصرة: بيانات الملف التعريفي غير منظمة بما يكفي لاستخراج تفاصيل كل عقار، راجع الملف التعريفي.</div><div style="height:14px"></div><a class="d-btn" href="6-badriya.pdf">⬇ تحميل الملف التعريفي (PDF)</a><a class="back" href="auctions.html">→ عودة إلى كل المزادات</a></div><a class="wa" href="https://wa.me/966508404422" target="_blank" rel="noopener">تواصل عبر واتساب</a></div><script>document.addEventListener("click",function(e){var b=e.target.closest(".video-poster[data-video]");if(!b)return;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.video+"?autoplay=1";f.title="فيديو المزاد";f.allow="autoplay; encrypted-media; picture-in-picture";f.allowFullscreen=true;b.replaceChildren(f);b.removeAttribute("style")});</script></body></html>
